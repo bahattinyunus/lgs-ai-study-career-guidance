@@ -4,9 +4,6 @@
 
 # 🎓 LGS 8. SINIF: THE ZENITH ARCHITECTURE
 
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 ### "Bilişsel Egemenlik ve LGS Stratejik Başarı Sistemi"
 
 [![LGS Focus](https://img.shields.io/badge/LGS-Focused-red?style=for-the-badge&logo=target)](https://github.com/bahattinyunus/Success-Map-8)
